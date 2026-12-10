@@ -3,7 +3,7 @@
  "package": "firecrawl",
  "version": "1.0.0",
  "title": "مكتبة firecrawl للغة APL",
- "description": "مكتبة firecrawl للغة APL. كلمات عربية للغة APL تلف حزمة firecrawl.",
+ "description": "كشط المواقع وتجهيزها للوكلاء بأسماء عربية: خيارات الوكيل وإعداد التسجيل.",
  "entry": "firecrawl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
